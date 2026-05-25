@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatGPT 완전 정복 — 생초보 가이드 2026</title>
+    <meta
+      name="description"
+      content="ChatGPT를 처음 쓰는 모두를 위한 A to Z 한국어 입문 강의형 가이드. 2026년 5월 25일 공식 OpenAI 자료 기준."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=premium-20260525-2144" />
+  </head>
+  <body>
+    <div class="glow-bg-container" aria-hidden="true">
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="GPT101 홈">
+        <span class="brand-caret"></span>
+        <strong>GPT101</strong>
+        <span>ChatGPT 한국어 가이드</span>
+      </a>
+      <div class="top-actions">
+        <a class="top-link" href="https://chatgpt.com" target="_blank" rel="noreferrer">ChatGPT</a>
+        <button id="themeToggle" class="icon-button" type="button" aria-label="테마 전환" title="테마 전환">
+          <span class="theme-dot"></span>
+        </button>
+        <button id="menuToggle" class="menu-button" type="button" aria-label="목차 열기">목차</button>
+      </div>
+    </header>
+
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <nav id="toc" class="toc"></nav>
+    </aside>
+
+    <div id="progress" class="progress"></div>
+
+    <main id="top" class="content">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">2026년 5월 25일 공식 OpenAI 자료 기준</p>
+          <h1>ChatGPT 처음 쓰는 사람을 위한 A to Z 가이드북</h1>
+          <p class="lead">
+            가입, 첫 질문, 요금제, GPT-5.5 모델 선택, 프롬프트, 검색, 파일 분석, 이미지,
+            음성, Canvas, Projects, Memory, GPTs, Apps, Deep Research, Agent mode, Tasks,
+            개인정보 설정까지 한 번에 따라가는 입문 강의입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#sec-04">가이드 시작</a>
+            <a class="secondary" href="#sec-05">요금제 보기</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="ChatGPT 사용 흐름 예시">
+          <div class="panel-dots"><span></span><span></span><span></span></div>
+          <div class="bubble user">회의 메모를 정리해서 팀에 보낼 수 있게 만들어줘.</div>
+          <div class="bubble assistant">
+            요약, 결정사항, 담당자별 액션 아이템, 다음 회의 안건으로 정리했습니다.
+            <div class="chips"><span>요약</span><span>표</span><span>파일</span><span>검색</span></div>
+          </div>
+          <div class="panel-footer"><span>Prompt</span><span>Context</span><span>Output</span></div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <article><strong>30</strong><span>입문부터 고급 활용까지</span></article>
+        <article><strong>A-Z</strong><span>일상, 업무, 학습, 창작, 자동화</span></article>
+        <article><strong>공식</strong><span>OpenAI Help Center 기준</span></article>
+      </section>
+
+      <div id="sections"></div>
+    </main>
+
+    <button id="backTop" class="back-top" type="button" aria-label="맨 위로 이동">↑</button>
+    <script src="./script.js?v=premium-20260525-2144"></script>
+  </body>
+</html>
