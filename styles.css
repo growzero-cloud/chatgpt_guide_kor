@@ -267,13 +267,11 @@ a:hover {
   box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.4);
 }
 
-.gz-sign {
-  font-size: 11px;
-  color: var(--text-muted, rgba(255,255,255,0.35));
-  font-weight: 500;
-  letter-spacing: .3px;
-  white-space: nowrap;
-  font-family: var(--font-body);
+.gz-logo {
+  height: 28px;
+  width: auto;
+  opacity: .85;
+  flex-shrink: 0;
 }
 
 .brand strong {
