@@ -45,6 +45,13 @@ const guides = [
         body: `
           <table><thead><tr><th>환경</th><th>추천 상황</th><th>특징</th></tr></thead><tbody><tr><td>Web</td><td>처음 시작, 문서 작업, 설정 관리</td><td>chatgpt.com에서 바로 사용</td></tr><tr><td>iOS / Android</td><td>이동 중 질문, 음성, 사진 질문</td><td>공식 앱 설치 후 사용</td></tr><tr><td>macOS 앱</td><td>컴퓨터 작업 중 빠르게 호출</td><td>macOS 14, Apple Silicon 기준</td></tr><tr><td>Windows 앱</td><td>PC 작업 중 companion window 사용</td><td>Windows 10 17763.0 이상 기준</td></tr></tbody></table>
           <div class="callout warning"><strong>공식 앱 확인</strong><p>모바일 앱은 App Store 또는 Google Play에서 게시자가 OpenAI인지 확인해야 합니다. 비슷한 이름의 비공식 앱을 피하세요.</p></div>
+          <h3>어떻게 시작하나요?</h3>
+          <ol>
+            <li><strong>웹 브라우저</strong>: chatgpt.com 접속 → 계정 없어도 기본 대화 가능. 로그인하면 기록 저장.</li>
+            <li><strong>iOS/Android 앱</strong>: App Store 또는 Google Play에서 "ChatGPT" 검색 → 게시자 OpenAI 확인 → 설치 → OpenAI 계정으로 로그인.</li>
+            <li><strong>macOS 앱</strong>: chatgpt.com/download 접속 → macOS 버전 다운로드 → 설치 후 로그인. Spotlight(Cmd+Space)에서 "ChatGPT"로 바로 호출 가능.</li>
+            <li><strong>Windows 앱</strong>: Microsoft Store에서 "ChatGPT" 검색 → 설치 → 로그인. Alt+Space로 어디서든 호출.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app" target="_blank" rel="noreferrer">macOS app</a>, <a href="https://help.openai.com/en/articles/9982051-using-chatgpt-for-windows" target="_blank" rel="noreferrer">Windows app</a>, <a href="https://help.openai.com/en/articles/7908378-where-can-i-download-the-openai-chatgpt-ios-app-on-the-apple-app-store" target="_blank" rel="noreferrer">iOS app</a>, <a href="https://help.openai.com/en/articles/7920239" target="_blank" rel="noreferrer">Android app</a></p>
         `,
       },
@@ -79,6 +86,14 @@ const guides = [
         body: `
           <table><thead><tr><th>플랜</th><th>추천 대상</th><th>핵심 차이</th></tr></thead><tbody><tr><td>Free</td><td>처음 체험</td><td>GPT-5.5 Instant 제한 사용, 검색, 일부 업로드/이미지/메모리 제한</td></tr><tr><td>Go</td><td>더 많이 대화하고 싶은 개인</td><td>Free보다 메시지, 업로드, 이미지, 메모리 확대. 일부 지역/조건에 따라 제공</td></tr><tr><td>Plus</td><td>일상 업무와 학습에 본격 사용</td><td>GPT-5.5 Thinking, 확장된 업로드/Deep Research/Agent mode/Projects/Tasks/GPTs</td></tr><tr><td>Pro</td><td>고강도 작업, 리서치, 긴 맥락</td><td>GPT-5.5 Pro, 더 높은 사용량, 최대 수준의 메모리/컨텍스트/리서치</td></tr><tr><td>Business</td><td>팀과 회사</td><td>전용 워크스페이스, 관리자 기능, 업무용 앱 연결, 기본적으로 비즈니스 데이터 학습 미사용</td></tr><tr><td>Enterprise</td><td>대규모 조직</td><td>고급 보안, 데이터 거주지, 권한, SLA, 맞춤 계약</td></tr></tbody></table>
           <div class="callout warning"><strong>가격과 제공 기능은 바뀔 수 있습니다</strong><p>결제 전에는 반드시 공식 가격 페이지에서 지역, 세금, 제공 여부, 한도를 확인하세요.</p></div>
+          <h3>요금제 변경 방법</h3>
+          <ol>
+            <li>chatgpt.com 접속 후 우측 상단 프로필 아이콘 클릭.</li>
+            <li><strong>Upgrade plan</strong> 또는 <strong>My plan</strong> 선택.</li>
+            <li>원하는 플랜의 <strong>Get [플랜명]</strong> 버튼 클릭.</li>
+            <li>카드 정보 입력 후 결제 완료. 즉시 적용.</li>
+            <li>해지: 같은 경로 → <strong>Manage subscription</strong> → <strong>Cancel plan</strong>. 남은 기간은 사용 가능.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://chatgpt.com/pricing/" target="_blank" rel="noreferrer">ChatGPT Pricing</a></p>
         `,
       },
@@ -90,6 +105,13 @@ const guides = [
         body: `
           <table><thead><tr><th>모델</th><th>언제 쓰나</th><th>초보자 판단법</th></tr></thead><tbody><tr><td>GPT-5.5 Instant</td><td>일상 질문, 요약, 번역, 짧은 글쓰기</td><td>대부분은 기본값으로 충분</td></tr><tr><td>GPT-5.5 Thinking</td><td>복잡한 계획, 분석, 논리 검토, 긴 문제 풀이</td><td>생각해서 풀어야 한다면 선택</td></tr><tr><td>GPT-5.5 Pro</td><td>가장 어려운 작업, 장시간 워크플로우, 연구급 문제</td><td>Pro/일부 비즈니스 계정에서 사용</td></tr></tbody></table>
           <ul><li>모델을 모르겠으면 기본값으로 시작합니다.</li><li>답변이 얕거나 계산/비교가 많으면 Thinking을 씁니다.</li><li>공식 문서 기준으로 Pro에는 일부 도구 예외가 있으므로 필요한 기능과 함께 확인합니다.</li></ul>
+          <h3>모델 바꾸는 방법</h3>
+          <ol>
+            <li>chatgpt.com에서 입력창 위 또는 New chat 시작 시 <strong>모델 선택기</strong>(이름 표시된 드롭다운)를 클릭.</li>
+            <li>목록에서 원하는 모델(GPT-5.5 Instant / Thinking / Pro) 선택.</li>
+            <li>해당 대화에서만 적용됨. 새 대화를 시작하면 기본값으로 돌아올 수 있음.</li>
+            <li>플랜에 따라 보이는 모델이 다름. Thinking·Pro는 Plus 이상에서 표시됨.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/ko-kr/articles/11909943-gpt-5-in-chatgpt" target="_blank" rel="noreferrer">ChatGPT의 GPT-5.5</a></p>
         `,
       },
@@ -135,6 +157,13 @@ const guides = [
 공식 자료와 신뢰도 높은 출처를 우선으로 검색하고,
 출처 링크와 날짜를 함께 표로 정리해줘.</code></pre>
           <div class="callout warning"><strong>출처가 있어도 검토해야 합니다</strong><p>검색 결과 요약은 유용하지만, 중요한 인용문, 숫자, 정책은 원문 링크를 열어 직접 확인해야 합니다.</p></div>
+          <h3>검색 기능 사용 방법</h3>
+          <ol>
+            <li>입력창 하단 도구 아이콘 중 <strong>Search</strong>(돋보기) 아이콘을 클릭해 활성화.</li>
+            <li>또는 메시지에 "검색해줘", "최신 자료 찾아줘"라고 쓰면 자동으로 Search를 사용.</li>
+            <li>답변 아래 표시된 <strong>출처 링크</strong>를 클릭해 원문을 직접 확인.</li>
+            <li>날짜가 오래됐거나 없으면 "2026년 최신 기준으로 다시 검색해줘"라고 추가 요청.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/9237897-chatgpt-search/" target="_blank" rel="noreferrer">ChatGPT search</a></p>
         `,
       },
@@ -152,6 +181,14 @@ const guides = [
 4. 가장 중요한 인사이트 5개
 5. 바로 실행할 액션 3개
 순서로 정리해줘.</code></pre>
+          <h3>파일 올리는 방법</h3>
+          <ol>
+            <li>입력창 왼쪽 <strong>클립(📎) 아이콘</strong> 클릭 → 내 기기에서 파일 선택.</li>
+            <li>또는 파일을 입력창 위로 <strong>드래그 앤 드롭</strong>.</li>
+            <li>파일이 썸네일로 표시되면 정상 업로드. 메시지 입력 후 전송.</li>
+            <li>지원 형식: PDF, Word, Excel, CSV, 이미지(jpg/png), 텍스트 파일 등. 단일 파일 최대 512MB.</li>
+            <li>여러 파일을 동시에 올릴 수 있음. 비교/통합 분석도 가능.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/articles/8437071-data-analysis-with-chatgpt/" target="_blank" rel="noreferrer">Data analysis</a>, <a href="https://help.openai.com/en/articles/8555545-uploading-files-in-chatgpt" target="_blank" rel="noreferrer">File Uploads FAQ</a></p>
         `,
       },
@@ -166,10 +203,17 @@ const guides = [
 주제: ChatGPT 입문
 분위기: 깔끔하고 신뢰감 있게
 비율: 16:9
-텍스트: "처음 쓰는 ChatGPT"
+텍스트: “처음 쓰는 ChatGPT”
 피할 것: 과한 네온, 복잡한 배경, 작은 글자</code></pre>
-          <div class="callout"><strong>편집 요청 팁</strong><p>“왼쪽 상단 로고만 제거”, “배경을 투명하게”, “문구를 크게”처럼 위치와 변경 범위를 말하면 결과가 안정적입니다.</p></div>
-          <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/11084440-chatgpt-image-libraryopenai" target="_blank" rel="noreferrer">Images in ChatGPT</a></p>
+          <div class=”callout”><strong>편집 요청 팁</strong><p>”왼쪽 상단 로고만 제거”, “배경을 투명하게”, “문구를 크게”처럼 위치와 변경 범위를 말하면 결과가 안정적입니다.</p></div>
+          <h3>어떻게 하나요?</h3>
+          <ol>
+            <li><strong>이미지 이해(분석)</strong>: 클립 아이콘으로 이미지 업로드 → “이 이미지에서 ○○을 찾아줘” 입력.</li>
+            <li><strong>이미지 생성</strong>: 입력창에 원하는 장면을 설명 → 전송. 또는 도구 아이콘에서 Image 선택 후 요청.</li>
+            <li><strong>이미지 편집</strong>: 생성된 이미지 아래 <strong>Edit</strong> 버튼 클릭 → 수정할 영역 브러시로 선택 → 변경 내용 입력.</li>
+            <li>편집은 원본 이미지를 업로드한 뒤에도 동일 방법으로 진행 가능.</li>
+          </ol>
+          <p class=”source-line”>공식 기준: <a href=”https://help.openai.com/en/articles/11084440-chatgpt-image-libraryopenai” target=”_blank” rel=”noreferrer”>Images in ChatGPT</a></p>
         `,
       },
       {
@@ -183,6 +227,14 @@ const guides = [
 중간에 끊지 말고 듣다가, 내가 "정리해줘"라고 하면
 핵심 주장, 근거, 다음 행동으로 정리해줘.</code></pre>
           <div class="callout warning"><strong>음성도 실수할 수 있습니다</strong><p>날짜, 시간, 위치, 의료/법률/금융처럼 중요한 정보는 다시 확인하세요.</p></div>
+          <h3>Voice 시작 방법</h3>
+          <ol>
+            <li><strong>모바일 앱</strong>: 입력창 오른쪽 <strong>파형(🎙) 아이콘</strong> 탭 → 마이크 권한 허용 → 말하기 시작.</li>
+            <li>말이 끝나면 자동 전송되거나, 버튼을 다시 눌러 수동 전송.</li>
+            <li><strong>고급 음성 모드</strong>: 오른쪽 하단 헤드폰 아이콘 → 실시간 대화 시작. Plus 이상 사용 가능.</li>
+            <li>음성 대화 중 이미지를 카메라로 찍어 함께 질문할 수 있음(모바일).</li>
+            <li>종료: 화면 중앙 정지 버튼 탭.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/8400625-voice-conversations-faq" target="_blank" rel="noreferrer">Voice Mode FAQ</a></p>
         `,
       },
@@ -200,6 +252,14 @@ const guides = [
           <ul><li>블로그 글, 제안서, 강의안처럼 여러 번 고칠 문서</li><li>HTML, JavaScript, Python 같은 코드 초안</li><li>문단 일부만 선택해서 수정하고 싶을 때</li></ul>
           <pre><code>이 답변을 canvas로 열어줘.
 내가 직접 문장을 고치면, 전체 흐름을 유지하면서 어색한 부분만 제안해줘.</code></pre>
+          <h3>Canvas 여는 방법</h3>
+          <ol>
+            <li>입력창에 "canvas로 작성해줘" 또는 "canvas를 열어줘"라고 요청.</li>
+            <li>또는 도구 아이콘 중 <strong>Canvas</strong>를 클릭한 뒤 내용 요청.</li>
+            <li>화면 오른쪽에 편집 패널이 열리면 텍스트를 직접 클릭해 수정 가능.</li>
+            <li>특정 문단을 드래그로 선택 → 오른쪽 맥락 메뉴에서 "짧게", "어조 변경", "번역" 등 선택.</li>
+            <li>완성된 내용은 <strong>복사</strong> 또는 <strong>다운로드</strong> 버튼으로 저장.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/9930697-what-is-the-canvas-featue-in-chatgpt-and-how-do-i-use-it" target="_blank" rel="noreferrer">Canvas FAQ</a></p>
         `,
       },
@@ -214,6 +274,15 @@ const guides = [
           <pre><code>이 프로젝트의 목표는 온라인 강의 런칭이야.
 대상, 가격, 커리큘럼, 마케팅 문구를 계속 같은 기준으로 관리해줘.
 앞으로 이 프로젝트 안에서는 초보자 대상, 친절하지만 과장 없는 톤을 유지해줘.</code></pre>
+          <h3>프로젝트 만드는 방법</h3>
+          <ol>
+            <li>왼쪽 사이드바 상단 <strong>"New project"</strong> 또는 <strong>"+"</strong> 아이콘 클릭.</li>
+            <li>프로젝트 이름 입력 후 생성.</li>
+            <li>프로젝트 안에서 <strong>Instructions</strong> 클릭 → 이 프로젝트 전용 지침 입력(톤, 형식, 맥락 등).</li>
+            <li>파일 추가: <strong>Add files</strong> → 자주 참고할 문서 업로드. 이 프로젝트 대화에서 항상 참고함.</li>
+            <li>새 대화를 시작할 때 프로젝트 안에서 시작하면 지침과 파일이 자동 적용됨.</li>
+            <li>기존 대화를 프로젝트로 이동: 대화 위에서 우클릭 → <strong>Move to project</strong>.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt" target="_blank" rel="noreferrer">Projects in ChatGPT</a></p>
         `,
       },
@@ -223,11 +292,20 @@ const guides = [
         title: "Memory와 Custom Instructions",
         summary: "ChatGPT가 나를 기억하게 할 수도 있고, 기억하지 않게 할 수도 있습니다. 설정을 이해하고 써야 합니다.",
         body: `
-          <table><thead><tr><th>기능</th><th>의미</th><th>예시</th></tr></thead><tbody><tr><td>Saved memories</td><td>계속 참고할 개인 선호와 사실</td><td>“나는 한국어로 짧게 답하는 걸 선호해”</td></tr><tr><td>Chat history reference</td><td>지난 대화 맥락을 참고</td><td>이전 프로젝트 방향을 이어서 제안</td></tr><tr><td>Custom Instructions</td><td>모든 대화에 적용할 고정 지침</td><td>“결론 먼저, 근거는 짧게”</td></tr></tbody></table>
+          <table><thead><tr><th>기능</th><th>의미</th><th>예시</th></tr></thead><tbody><tr><td>Saved memories</td><td>계속 참고할 개인 선호와 사실</td><td>”나는 한국어로 짧게 답하는 걸 선호해”</td></tr><tr><td>Chat history reference</td><td>지난 대화 맥락을 참고</td><td>이전 프로젝트 방향을 이어서 제안</td></tr><tr><td>Custom Instructions</td><td>모든 대화에 적용할 고정 지침</td><td>”결론 먼저, 근거는 짧게”</td></tr></tbody></table>
           <pre><code>앞으로 기억해줘.
 나는 한국어로 답변받고 싶고,
 설명은 결론 먼저, 실행 단계는 번호 목록으로 받는 것을 선호해.</code></pre>
-          <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/8983136" target="_blank" rel="noreferrer">Memory</a>, <a href="https://help.openai.com/en/articles/8096356-custom-instructions" target="_blank" rel="noreferrer">Custom Instructions</a></p>
+          <h3>설정 방법</h3>
+          <ol>
+            <li><strong>Memory 직접 추가</strong>: 대화 중 “기억해줘: ○○”라고 입력하면 저장됨.</li>
+            <li><strong>Memory 확인/삭제</strong>: Settings → Personalization → Manage memories → 항목별 삭제 가능.</li>
+            <li><strong>Custom Instructions 설정</strong>: 프로필 아이콘 → <strong>Customize ChatGPT</strong> → 두 칸 입력.<br>
+              ① “What would you like ChatGPT to know about you?” — 내 역할, 분야, 목표<br>
+              ② “How would you like ChatGPT to respond?” — 원하는 답변 방식, 길이, 언어</li>
+            <li><strong>Memory 끄기</strong>: Settings → Personalization → Memory 토글 OFF. 기존 기억은 유지됨.</li>
+          </ol>
+          <p class=”source-line”>공식 기준: <a href=”https://help.openai.com/en/articles/8983136” target=”_blank” rel=”noreferrer”>Memory</a>, <a href=”https://help.openai.com/en/articles/8096356-custom-instructions” target=”_blank” rel=”noreferrer”>Custom Instructions</a></p>
         `,
       },
       {
@@ -236,6 +314,33 @@ const guides = [
         title: "GPTs 만들기",
         summary: "GPTs는 특정 목적에 맞게 지침, 지식, 기능을 묶어둔 ChatGPT 버전입니다.",
         body: `
+          <h3>어떻게 만드나요?</h3>
+          <ol>
+            <li>chatgpt.com 왼쪽 사이드바 하단 <strong>Explore GPTs</strong> 클릭.</li>
+            <li>우측 상단 <strong>"+ Create"</strong> 버튼 클릭.</li>
+            <li><strong>Create 탭</strong>(대화로 만들기): 입력창에 GPT의 역할과 목적 설명 → ChatGPT가 이름·설명·지침을 자동 완성. 마음에 들 때까지 대화로 조정.</li>
+            <li><strong>Configure 탭</strong>(직접 설정):
+              <ul>
+                <li><strong>Name</strong>: GPT 이름</li>
+                <li><strong>Description</strong>: 한 줄 설명 (Explore 목록에 표시)</li>
+                <li><strong>Instructions</strong>: 역할, 답변 톤, 금지 행동, 출력 형식 상세 지침 (최대 8,000자)</li>
+                <li><strong>Conversation starters</strong>: 사용자가 처음 클릭할 예시 버튼 문구 (최대 4개)</li>
+                <li><strong>Knowledge</strong>: 참고용 파일 업로드 (PDF, txt 등, 최대 20개). 이 파일을 바탕으로 답변.</li>
+                <li><strong>Capabilities</strong>: Web Search / Image Generation / Code Interpreter 각각 켜기/끄기</li>
+                <li><strong>Actions</strong>: 외부 API 연결 (고급 기능, 선택 사항)</li>
+              </ul>
+            </li>
+            <li>우측 <strong>Preview 패널</strong>에서 실시간으로 테스트.</li>
+            <li>우측 상단 <strong>Save</strong> 클릭 → 공개 범위 선택:
+              <ul>
+                <li><strong>Only me</strong>: 나만 사용</li>
+                <li><strong>Anyone with a link</strong>: 링크를 받은 사람만 사용</li>
+                <li><strong>Public</strong>: GPT Store에 공개 (검색 가능)</li>
+              </ul>
+            </li>
+            <li>생성 완료 후 링크를 복사해 팀원이나 고객에게 공유.</li>
+          </ol>
+          <div class="callout"><strong>실전 팁</strong><p>Instructions에 "절대 하지 말 것"을 명시할수록 답변이 안정됨. 예: "환불 정책을 임의로 지어내지 않는다. 모르면 '운영자에게 문의하세요'라고 답한다."</p></div>
           <ul><li>매번 같은 역할과 톤을 반복해서 시킬 때</li><li>회사 소개, 상품 설명, FAQ 같은 지식을 계속 참고해야 할 때</li><li>팀 안에서 같은 방식의 답변을 공유하고 싶을 때</li></ul>
           <pre><code>내 온라인 강의 운영 보조 GPT를 만들고 싶어.
 역할: 수강생 질문 응대 초안 작성
@@ -257,6 +362,14 @@ const guides = [
 공통으로 반복되는 고객 요구사항을 표로 정리해줘.
 확인한 문서 링크도 함께 달아줘.</code></pre>
           <div class="callout warning"><strong>연결 권한은 신중하게</strong><p>앱 연결은 편하지만 민감한 문서 접근 권한이 포함될 수 있습니다. 업무 계정에서는 조직 정책을 먼저 확인하세요.</p></div>
+          <h3>앱 연결 방법</h3>
+          <ol>
+            <li>프로필 아이콘 → <strong>Settings</strong> → <strong>Connected apps</strong>.</li>
+            <li>연결할 앱(Google Drive, Slack, GitHub 등) 옆 <strong>Connect</strong> 클릭.</li>
+            <li>해당 앱의 로그인 및 권한 승인 진행.</li>
+            <li>연결 후 대화에서 "@Drive에서 찾아줘" 처럼 앱을 지정해 자료 요청 가능.</li>
+            <li>연결 해제: 같은 설정 화면 → <strong>Disconnect</strong>.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/9309188-connected-apps-on-chatgpt" target="_blank" rel="noreferrer">Apps in ChatGPT</a></p>
         `,
       },
@@ -271,6 +384,14 @@ const guides = [
 2026년 기준 ChatGPT를 업무 교육에 도입할 때의 장점과 리스크를 조사해줘.
 출처는 OpenAI 공식 자료, 교육기관 사례, 보안/개인정보 자료를 우선하고,
 최종 결과는 의사결정자용 2페이지 보고서 형식으로 작성해줘.</code></pre>
+          <h3>Deep Research 시작 방법</h3>
+          <ol>
+            <li>입력창 도구 아이콘 중 <strong>Deep research</strong> 클릭해 활성화. 또는 메시지 앞에 <code>/Deepresearch</code> 입력.</li>
+            <li>조사할 주제와 원하는 출력 형식(보고서, 표, 요약 등)을 구체적으로 입력 후 전송.</li>
+            <li>조사 진행 상황이 실시간으로 표시됨 (수분 ~ 수십 분 소요).</li>
+            <li>완료된 보고서의 각 문장에 출처 링크가 달림 → 클릭해 원문 확인.</li>
+            <li>결과물을 "표로 재정리해줘", "더 짧게 요약해줘"로 추가 가공 가능.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/10500283-deep-research-faq" target="_blank" rel="noreferrer">Deep research in ChatGPT</a></p>
         `,
       },
@@ -287,6 +408,14 @@ const guides = [
 차별화된 목차와 초안을 만들어줘.
 게시 전 확인해야 할 사실 목록도 따로 정리해줘.</code></pre>
           <div class="callout warning"><strong>중요 작업은 승인 지점을 두세요</strong><p>로그인, 결제, 제출, 삭제, 외부 전송 같은 행동은 반드시 사용자가 직접 확인하도록 지시하세요.</p></div>
+          <h3>Agent mode 시작 방법</h3>
+          <ol>
+            <li>입력창 도구 아이콘 중 <strong>Agent</strong> 또는 메시지 앞에 <code>/agent</code> 입력.</li>
+            <li>수행할 작업을 구체적으로 입력. 어떤 사이트에서, 어떤 파일을, 어떤 형태로 원하는지 명시.</li>
+            <li>Agent가 각 단계를 실행하면서 진행 상황을 표시함. 확인이 필요한 단계에서는 승인 요청.</li>
+            <li>민감한 작업(로그인·결제·전송)은 "반드시 내가 승인한 뒤 진행해"라고 지시.</li>
+            <li>작업 중단: 화면의 <strong>Stop</strong> 버튼 클릭.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/11752874-chatgpt-agent" target="_blank" rel="noreferrer">ChatGPT agent</a></p>
         `,
       },
@@ -300,6 +429,14 @@ const guides = [
           <pre><code>매주 월요일 오전 9시에 나에게 알려줘.
 이번 주 업무 우선순위를 정할 수 있도록
 지난주에 말한 목표를 바탕으로 질문 5개를 해줘.</code></pre>
+          <h3>Task 만드는 방법</h3>
+          <ol>
+            <li>입력창에 "매일/매주 ○시에 ○○해줘"처럼 반복 일정을 포함해 요청.</li>
+            <li>ChatGPT가 Task 설정 확인 메시지를 표시하면 <strong>Confirm</strong> 클릭.</li>
+            <li>등록된 Task 목록 확인: 왼쪽 사이드바 → <strong>Tasks</strong>.</li>
+            <li>Task 수정/삭제: Tasks 목록에서 항목 선택 → 수정하거나 삭제.</li>
+            <li>알림은 ChatGPT 앱 푸시 또는 이메일로 수신. Settings에서 알림 방식 조정 가능.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt" target="_blank" rel="noreferrer">Tasks in ChatGPT</a></p>
         `,
       },
@@ -314,6 +451,14 @@ const guides = [
 나는 고등학생이고 미분을 처음 배워.
 공식부터 말하지 말고, 그래프의 기울기 감각부터 질문하면서 설명해줘.
 중간중간 내가 이해했는지 확인해줘.</code></pre>
+          <h3>Study Mode 시작 방법</h3>
+          <ol>
+            <li>입력창 도구 아이콘 중 <strong>Study and learn</strong> 클릭. 또는 메시지 앞에 <code>/Study and learn</code> 입력.</li>
+            <li>공부할 주제, 현재 수준, 목표(시험 준비/개념 이해/문제 풀이)를 알려줌.</li>
+            <li>교재 사진이나 PDF를 함께 업로드하면 해당 내용 기반으로 진행.</li>
+            <li>ChatGPT가 답을 바로 주지 않고 질문으로 이해를 유도함 — 틀려도 힌트를 먼저 줌.</li>
+            <li>세션 마지막에 "오늘 배운 내용 문제 3개 내줘"라고 추가 요청해 복습.</li>
+          </ol>
           <p class="source-line">공식 기준: <a href="https://help.openai.com/en/articles/11780217" target="_blank" rel="noreferrer">ChatGPT Study Mode FAQ</a></p>
         `,
       },
