@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import sys
 from collections import Counter
 from html.parser import HTMLParser
@@ -61,7 +62,16 @@ def main() -> int:
         if count > 1:
             errors.append(f"index.html에 중복 id '{value}' {count}개")
 
-    known_ids = set(parser.ids)
+    # 일부 가이드는 script.js 데이터에서 섹션을 렌더링한다. 정적 HTML에 아직
+    # 없더라도 id: "..." 형태로 명시된 동적 섹션은 유효한 내부 앵커로 본다.
+    dynamic_ids: set[str] = set()
+    for js_path in ROOT.glob("*.js"):
+        source = js_path.read_text(encoding="utf-8")
+        dynamic_ids.update(
+            re.findall(r"""\bid\s*:\s*["']([^"']+)["']""", source)
+        )
+
+    known_ids = set(parser.ids) | dynamic_ids
     for attr, raw, line in parser.references:
         if not raw:
             continue
@@ -112,7 +122,8 @@ def main() -> int:
 
     print(
         "정적 검증 통과: "
-        f"id {len(parser.ids)}개, href/src {len(parser.references)}개, "
+        f"정적 id {len(parser.ids)}개, 동적 id {len(dynamic_ids)}개, "
+        f"href/src {len(parser.references)}개, "
         "중복 id·깨진 내부 앵커·없는 로컬 파일 없음"
     )
     return 0
