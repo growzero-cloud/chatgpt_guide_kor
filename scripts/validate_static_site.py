@@ -86,7 +86,7 @@ def main() -> int:
             continue
 
         local_path = unquote(parsed.path)
-        if not local_path or local_path == "/":
+        if not local_path:
             continue
         if local_path.startswith("/"):
             errors.append(
